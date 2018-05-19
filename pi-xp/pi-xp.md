@@ -50,8 +50,8 @@ required for fan operation.
 The PWM pin is connected to GPIO pin 12 and can be used for fan speed control. The TACH
 pin is not connected.
 
-### I2C
-The I2C ports provide 5V2 for up to three [I2C](https://en.wikipedia.org/wiki/I%C2%B2C) devices
+### I&#x00B2;C
+The I&#x00B2;C ports provide 5V2 for up to three [I$&#x00B2;C](https://en.wikipedia.org/wiki/I%C2%B2C) devices
 
 ### 1-Wire
 The 1-Wire ports provide 3V3 for up to three [1-wire](https://en.wikipedia.org/wiki/1-Wire) devices.

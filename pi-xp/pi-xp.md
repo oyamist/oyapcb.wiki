@@ -7,7 +7,7 @@ The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header 
 
 | Quantity | Description | Pins | Parts |
 | :--------: | ----------- | :----: | :----: |
-| 1 | 5.2V input | 5V2, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |
+| 1 | 5.2V input | 5V2, GND | [CONN HDR](https://www.digikey.com/product-detail/en/molex-llc/0705430001/WM4800-ND/114915) |
 | 1 | 12V input | 12V, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |
 | 2 | 12V outputs (fused) | 12V, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |
 | 3 | I2C | SCL, SDA, 5V2, GND | [0.1" Pin Header](https://www.digikey.com/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214) |

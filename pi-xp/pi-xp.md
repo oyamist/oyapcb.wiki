@@ -51,11 +51,20 @@ The PWM pin is connected to GPIO pin 12 and can be used for fan speed control. T
 pin is not connected.
 
 ### I&#x00B2;C
-The I&#x00B2;C ports provide 5V2 for up to three [I$&#x00B2;C](https://en.wikipedia.org/wiki/I%C2%B2C) devices
+The I&#x00B2;C ports provide 5V2 for up to three [I&#x00B2;C](https://en.wikipedia.org/wiki/I%C2%B2C) devices
 
 ### 1-Wire
-The 1-Wire ports provide 3V3 for up to three [1-wire](https://en.wikipedia.org/wiki/1-Wire) devices.
+The 1-Wire ports provide 3V3 for up to three [1-Wire](https://en.wikipedia.org/wiki/1-Wire) devices.
 Use of 1-Wire ports requires installation of 4.7K resistor.
+
+### Input Ports
+The three output ports provide signals to GPIO pins.
+A 3V3 pin provides power as required.
+
+### Output Ports
+The three output ports provide signals from GPIO pins.
+A 3V3 provides power for devices 
+(e.g., [FeatherWing Relay](https://www.adafruit.com/product/2895?gclid=EAIaIQobChMIydTciJ6S2wIVRDyBCh2iGgWUEAQYAyABEgJC3fD_BwE)) as required.
 
 #### Manufacture
 PCB manufacturers such as [OSHPARK](https://oshpark.com/) will accept the 

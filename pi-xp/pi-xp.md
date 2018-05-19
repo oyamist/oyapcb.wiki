@@ -1,12 +1,12 @@
-#OyaMist PI-XP
-
-<img src='pi-xp.png'/>
+### OyaMist PI-XP
 
 The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header into
 18 logical ports:
 
+<img src='pi-xp.png'/>
+
 | Quantity | Description | Pins |
-| -------- | ----------- | ---- |
+| :--------: | ----------- | :----: |
 | 1 | 5.2V input | 5V2, GND |
 | 1 | 12V input | 12V, GND |
 | 2 | 12V outputs (fused) | 12V, GND |

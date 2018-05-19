@@ -5,22 +5,32 @@ The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header 
 
 <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp.png'/>
 
-| Quantity | Description | Pins |
-| :--------: | ----------- | :----: |
+| Quantity | Description | Pins | Parts |
+| :--------: | ----------- | :----: | :----: |
 | 1 | 5.2V input | 5V2, GND |
-| 1 | 12V input | 12V, GND |
-| 2 | 12V outputs (fused) | 12V, GND |
-| 3 | I2C | SCL, SDA, 5V2, GND |
-| 3 | 1-WIRE | GND, W1, 3V3 |
-| 3 | Input | GND, DATA, 3V3 |
-| 3 | Output | GND, 3V3, DATA |
-| 1 | PWM Fan | PWM, TACH, 12V, GND |
-| 1 | 3V3 LED Indicator | 3V3, GND |
+| 1 | 12V input | 12V, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |
+| 2 | 12V outputs (fused) | 12V, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |
+| 3 | I2C | SCL, SDA, 5V2, GND | [0.1" Pin Header](https://www.digikey.com/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214) |
+| 3 | 1-WIRE | GND, W1, 3V3 | [0.1" Pin Header](https://www.digikey.com/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214) |
+| 3 | Input | GND, DATA, 3V3 | [0.1" Pin Header](https://www.digikey.com/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214) |
+| 3 | Output | GND, 3V3, DATA | [0.1" Pin Header](https://www.digikey.com/product-detail/en/sullins-connector-solutions/PRPC040SAAN-RC/S1011EC-40-ND/2775214) |
+| 1 | PWM Fan | PWM, TACH, 12V, GND | [PWM Fan Header](https://www.digikey.com/product-detail/en/molex-llc/0470533000/WM9797-ND/3262217) |
+| 1 | 3V3 LED Indicator | 3V3, GND | [Indicator LED](https://www.digikey.com/product-detail/en/lumex-opto-components-inc/SSL-LX5093BGD/67-1496-ND/273361) |
+| 1 | 5A Fuse Holder | 12V, GND | [5A Fuse Hplder](https://www.digikey.com/product-detail/en/keystone-electronics/3552/36-3552-ND/2137307) |
 
 #### Power Ports
+OyaMist hardware is designed to work with 12V DC power. This voltage satisfies
+the US National Electrical Code limitation of 15V for outdoor low-voltage circuits
+subject to wet contact.
+
 The 5.2V power input port provides 5.2V power to the Raspberry Pi via GPIO and 
 is recommended as a replacement for the Raspberry Pi's own micro-USB power jack.
-For example, you can easily provide 5.2V with a 
-[LM2596](https://smile.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=LM259)
-buck converter from 12V.
+For example, 
+an [LM2596](https://smile.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=LM259)
+buck converter 
+can easily provide 5.2V from 12V.
 
+The 12V power input is fused and is split 
+into the two 12V power outputs. One of those can be dedicated to powering
+an [LM2596](https://smile.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=LM259)
+for the Raspberry Pi. The other power input can be used to power pumps, etc.

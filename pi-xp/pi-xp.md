@@ -61,10 +61,22 @@ Use of 1-Wire ports requires installation of 4.7K resistor.
 The three output ports provide signals to GPIO pins.
 A 3V3 pin provides power as required.
 
+| Port  | Pins  |
+| :---: | :---: |
+| OUT1  | GND, 3V3, GPIO40 |
+| OUT2  | GND, 3V3, GPIO38 |
+| OUT3  | GND, 3V3, GPIO36 |
+
 ### Output Ports
 The three output ports provide signals from GPIO pins.
 A 3V3 provides power for devices 
 (e.g., [FeatherWing Relay](https://www.adafruit.com/product/2895?gclid=EAIaIQobChMIydTciJ6S2wIVRDyBCh2iGgWUEAQYAyABEgJC3fD_BwE)) as required.
+
+| Port  | Pins  |
+| :---: | :---: |
+| OUT1  | GND, 3V3, GPIO29 |
+| OUT2  | GND, 3V3, GPIO31 |
+| OUT3  | GND, 3V3, GPIO33 |
 
 #### Manufacture
 PCB manufacturers such as [OSHPARK](https://oshpark.com/) will accept the 

@@ -1,20 +1,21 @@
 ### OyaMist PI-XP
 
 The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header into
-19 logical ports:
+20 logical ports:
 
-*Front (peripheral side)*
 <a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png'>
   <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png' width=400px/></a>
+  <i>Front (cable headers)</i>
+</i>
 
-*Back (Raspberry Pi side)*
 <a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png'>
   <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png' width=400px/>
-  <i>Back (Raspberry Pi side)</i>
+  <i>Back (Raspberry Pi socket)</i>
 </a>
 
 | Quantity | Description | Pins | Parts |
 | :--------: | ----------- | :----: | :----: |
+| 1 | Raspberry Pi socket | pins 1-40 | [PC SOCKET](https://www.digikey.com/product-detail/en/harwin-inc/M20-7832046/952-2150-ND/3728114) |
 | 1 | 5.2V input | 5V2, GND | [CONN HDR](https://www.digikey.com/product-detail/en/molex-llc/0705430001/WM4800-ND/114915) |
 | 1 | 12V input | 12V, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |
 | 2 | 12V outputs (fused) | 12V, GND | [EuroStyle TERM BLK HDR](https://www.digikey.com/product-detail/en/amphenol-anytek/OQ0653500000G/609-4278-ND/2509128) |

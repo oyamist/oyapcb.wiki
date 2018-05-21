@@ -3,10 +3,13 @@
 The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header into
 19 logical ports:
 
-**Front** <a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png'>
+<a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png'>
  <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png' width=400px/></a>
-**Back** <a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png'>
+**Front** (peripheral side)
+
+<a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png'>
  <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png' width=400px/></a>
+**Back** (Raspberry Pi side)
 
 | Quantity | Description | Pins | Parts |
 | :--------: | ----------- | :----: | :----: |

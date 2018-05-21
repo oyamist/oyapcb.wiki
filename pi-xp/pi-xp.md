@@ -42,7 +42,10 @@ subject to wet contact.
 The 12V power input is fused and is split 
 into the two 12V power outputs. One 12V power outpu can be dedicated to powering
 the Raspberry Pi via a buck converter. 
-The other power output can be used to power pumps, etc.
+The other power output can be used to power pumps, etc. Requires:
+
+* 12V/5A fuse 
+* 12V power input
 
 The 5.2V power input port provides 5.2V power to the Raspberry Pi via GPIO and 
 is recommended as a replacement for the Raspberry Pi's own micro-USB power jack.
@@ -58,7 +61,10 @@ so be sure to use a ~3.2V indicator LED.
 The PWM fan port takes a 4-pin 12V PWM fan header. The 12V,GND pins are
 required for fan operation. 
 The PWM pin is connected to GPIO pin 12 and can be used for fan speed control. The TACH
-pin is not connected.
+pin is not connected. Requires:
+
+* 12V/5A fuse 
+* 12V power input
 
 ### I&#x00B2;C
 The I&#x00B2;C ports provide 5V2 for up to three [I&#x00B2;C](https://en.wikipedia.org/wiki/I%C2%B2C) devices
@@ -93,6 +99,10 @@ PCB manufacturers such as [OSHPARK](https://oshpark.com/) will accept the
 [PI-XP Kicad Specification](https://github.com/oyamist/oyapcb/blob/master/pi-xp/pi-xp.kicad_pcb)
 and manufacture the PI-XP for you.
 
+### Assembly
+Although you can assemble all the parts listed for the PI-XP, 
+the only required part is the 40-pin socket for the Raspberry Pi.
+You can assemble as many or as few of the headers as you need.
 
 ### Accessories
 

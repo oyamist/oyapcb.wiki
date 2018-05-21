@@ -1,4 +1,4 @@
-### OyaMist PI-XP
+## OyaMist PI-XP
 
 The PI-XP is designed as a passive backplane with no active components. 
 Active electronics (e.g., Raspberry Pi, relay boards, etc.) are plugged into
@@ -34,7 +34,7 @@ The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header 
 | 1 | 5A Fuse Holder | 12V, GND | [5A Fuse Holder](https://www.digikey.com/product-detail/en/keystone-electronics/3552/36-3552-ND/2137307), [5A Fuse](https://www.digikey.com/product-detail/en/littelfuse-inc/36915000000/F5464CT-ND/3306854) |
 
 
-#### Power Ports
+### Power Ports
 The OyaMist PI-XP is designed to work with 12V DC power. This voltage satisfies
 the US National Electrical Code limitation of 15V for outdoor low-voltage circuits
 subject to wet contact.
@@ -88,7 +88,7 @@ A 3V3 provides power for devices
 | OUT2  | GND, 3V3, GPIO31 |
 | OUT3  | GND, 3V3, GPIO33 |
 
-#### Manufacture
+### Manufacture
 PCB manufacturers such as [OSHPARK](https://oshpark.com/) will accept the 
 [PI-XP Kicad Specification](https://github.com/oyamist/oyapcb/blob/master/pi-xp/pi-xp.kicad_pcb)
 and manufacture the PI-XP for you.

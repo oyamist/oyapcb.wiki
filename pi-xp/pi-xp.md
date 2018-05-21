@@ -5,11 +5,11 @@ The OyaMist PI-XP GPIO extender board breaks out the Raspberry Pi 40-pin header 
 
 <a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png'>
  <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-front.png' width=400px/></a>
-**Front** (peripheral side)
+__Front (peripheral side)__
 
 <a href='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png'>
  <img src='https://raw.githubusercontent.com/wiki/oyamist/oyapcb/pi-xp/pi-xp-back.png' width=400px/></a>
-**Back** (Raspberry Pi side)
+__Back (Raspberry Pi side)__
 
 | Quantity | Description | Pins | Parts |
 | :--------: | ----------- | :----: | :----: |

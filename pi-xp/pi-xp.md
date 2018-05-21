@@ -104,7 +104,7 @@ and manufacture the PI-XP for you.
 ### Assembly
 Although you can assemble all the parts listed for the PI-XP, 
 the only required part is the 40-pin socket for the Raspberry Pi.
-You can assemble as many or as few of the headers as you need.
+You can assemble as many or as few of the other parts as required.
 
 ### Accessories
 

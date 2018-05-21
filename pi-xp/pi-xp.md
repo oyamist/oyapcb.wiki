@@ -71,7 +71,9 @@ The I&#x00B2;C ports provide 5V2 for up to three [I&#x00B2;C](https://en.wikiped
 
 ### 1-Wire
 The 1-Wire ports provide 3V3 for up to three [1-Wire](https://en.wikipedia.org/wiki/1-Wire) devices.
-Use of 1-Wire ports requires installation of 4.7K resistor.
+Requires:
+
+* 4.7K resistor
 
 ### Input Ports
 The three output ports provide signals to GPIO pins.
